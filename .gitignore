@@ -1,0 +1,44 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+dist/
+.cloudflare/
+.wrangler/
+.firebase/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Environment & credentials (never commit)
+.env
+.env.*
+!.env.local.example
+.dev.vars*
+.firebaserc
+*-firebase-adminsdk-*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Tests & screenshots
+test/
+tests/
+__tests__/
+*.test.*
+*.spec.*
+screenshots/
+media_*
+
+# Duplicate root Lottie source files (served copies live in public/animations/)
+/*.lottie
+
+# Legacy unused prototype folder
+functions/
